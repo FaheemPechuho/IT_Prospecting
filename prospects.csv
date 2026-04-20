@@ -1,0 +1,50 @@
+﻿Vertical,Organization Name,Website,Careers Page,Contact Page,Apply Email,Info Email,HR Email,Source URL,Country,Notes,Custom Requirement,Application Status
+Finance / FinTech,Stripe,stripe.com,stripe.com/jobs,https://stripe.com/contact,candidatefeedback-applications@stripe.com,,,seed_data,USA,API-first payments,Emphasize API integration projects and developer tooling experience,Researching
+Finance / FinTech,Klarna,klarna.com,klarna.com/careers,,,,,seed_data,Sweden,BNPL leader,"Highlight any BNPL, payments, or fintech domain knowledge",Not started
+Finance / FinTech,Faysal Bank,faysalbank.com,faysalbank.com/careers,,,,,seed_data,Pakistan,Islamic banking,"Mention compliance awareness, data integrity, and security consciousness",Not started
+Finance / FinTech,HBL,hbl.com,hbl.com/careers,https://hbl.com/contact,,,,seed_data,Pakistan,Largest bank in PK,"Stress reliability, security awareness, and banking domain",Not started
+Finance / FinTech,SadaPay,sadapay.pk,sadapay.pk/careers,https://sadapay.pk/contact,,,,seed_data,Pakistan,Digital neobank,Mention knowledge of SBP regulations and neobank UX,Not started
+Healthcare / HealthTech,Sehat Kahani,sehatkahani.com,sehatkahani.com/jobs,https://sehatkahani.com/contact,,support@sehatkahani.com,recruitment@sehatkahani.com,seed_data,Pakistan,Telehealth platform,Highlight Python/ML skills; mention telehealth or social impact,Researching
+Healthcare / HealthTech,Nabta Health,nabtahealth.com,nabtahealth.com/careers,https://nabtahealth.com/contact,,,,seed_data,UAE,Women's digital health,"Stress data privacy (HIPAA awareness), reliability, and patient safety",Not started
+Healthcare / HealthTech,Shifa4U,shifa4u.com,shifa4u.com/careers,https://shifa4u.com/contact-us,,info@shifa4u.com,,seed_data,Pakistan,Online clinic PK,Focus on patient-facing UX and healthcare data sensitivity,Researching
+Healthcare / HealthTech,Epic Systems,epic.com,epic.com/careers,https://epic.com/contact,email_link_careers@epic.com,email_link_media@epic.com,,seed_data,USA,Largest EHR system,"Stress data privacy (HIPAA awareness), reliability, and patient safety",Researching
+Travel & Hospitality,Booking.com,booking.com,careers.booking.com,,,,,seed_data,Netherlands,,"Highlight real-time systems, booking APIs, or customer experience",Not started
+Travel & Hospitality,Airbnb,airbnb.com,careers.airbnb.com,https://airbnb.com/contact,,,,seed_data,USA,,"Highlight real-time systems, booking APIs, or customer experience",Not started
+Travel & Hospitality,Sastaticket,sastaticket.pk,sastaticket.pk/careers,,,,,seed_data,Pakistan,Travel OTA PK,"Highlight real-time systems, booking APIs, or customer experience",Not started
+E-Commerce & Retail,Daraz,daraz.pk,daraz.pk/careers,https://daraz.pk/contact,,,,seed_data,Pakistan,Alibaba subsidiary,"Reference large-scale e-commerce, Alibaba ecosystem, logistics APIs",Not started
+E-Commerce & Retail,Shopify,shopify.com,shopify.com/careers,https://shopify.com/contact,,,rohit.mishra@shopify.com,seed_data,Canada,,"Mention merchant success, Rails/Go experience, distributed systems",Researching
+E-Commerce & Retail,Markhor,markhor.com,markhor.com/jobs,,,,,seed_data,Pakistan,Artisan goods brand,"Emphasize scalability, payment integration, and conversion optimization",Not started
+E-Commerce & Retail,Goto.com.pk,goto.com.pk,goto.com.pk/careers,,,,,seed_data,Pakistan,Local e-commerce,"Emphasize scalability, payment integration, and conversion optimization",Not started
+Media & Entertainment,Spotify,spotify.com,spotifyjobs.com,https://spotify.com/contact,,,,seed_data,Sweden,,"Mention streaming protocols, CDN knowledge, or content management",Not started
+Media & Entertainment,ARY Digital,ary.tv,ary.tv/careers,https://ary.tv/contact,,,,seed_data,Pakistan,Largest PK media group,"Mention streaming, content delivery, or broadcast technology",Not started
+Media & Entertainment,Geo TV,geo.tv,geo.tv/careers,https://geo.tv/contact,,,,seed_data,Pakistan,,"Mention streaming protocols, CDN knowledge, or content management",Not started
+Marketing & Advertising,Publicis,publicisgroupe.com,publicisgroupe.com/en/careers,,,,,seed_data,France,,"Reference analytics, A/B testing, or campaign automation experience",Not started
+Marketing & Advertising,Brainchild,brainchild.co,brainchild.co/careers,https://brainchild.co/contact,,,,seed_data,Pakistan,Digital agency PK,"Reference analytics, A/B testing, or campaign automation experience",Not started
+Marketing & Advertising,Digital Eggheads,digitaleggheads.com,digitaleggheads.com/careers,https://digitaleggheads.com/contact,,,,seed_data,Pakistan,SEO/SEM agency,"Reference analytics, A/B testing, or campaign automation experience",Not started
+Aviation & Logistics,Pakistan Airlines,piac.com.pk,piac.com.pk/careers,https://piac.com.pk/contact,,,,seed_data,Pakistan,National carrier,"Stress reliability, real-time data processing, and safety-critical systems",Not started
+Aviation & Logistics,TCS,tcs.com.pk,tcs.com.pk/careers,,,,,seed_data,Pakistan,Courier & logistics,"Stress logistics optimization, route planning, or last-mile delivery",Not started
+Aviation & Logistics,Leopard Courier,leopardscourier.com,leopardscourier.com/careers,,,,,seed_data,Pakistan,,"Stress reliability, real-time data processing, and safety-critical systems",Not started
+Food & Agriculture,Airlift (Grocery),airlift.pk,airlift.pk/careers,,,,,seed_data,Pakistan,Quick commerce,Highlight supply-chain optimization or IoT/sensor data experience,Not started
+Food & Agriculture,Farmdar,farmdar.com,farmdar.com/careers,https://farmdar.com/contact,,,,seed_data,Pakistan,AgriTech — satellite crop monitoring,"Mention remote sensing, GIS, or satellite data if applicable",Not started
+Education & Training,Coursera,coursera.org,coursera.org/about/careers,https://coursera.org/about/contact,,,,seed_data,USA,,"Emphasize accessibility, learning outcomes, and content delivery",Not started
+Education & Training,Sabaq Foundation,sabaq.pk,sabaq.pk/careers,https://sabaq.pk/contact,,,,seed_data,Pakistan,Free Urdu education,"Emphasize mission-driven work, Urdu content, social impact",Not started
+Education & Training,Taleemabad,taleemabad.com,taleemabad.com/careers,https://taleemabad.com/contact,,info@taleemabad.com,hr@taleemabad.com,seed_data,Pakistan,EdTech startup,"Emphasize accessibility, learning outcomes, and content delivery",Researching
+Education & Training,Ilmversity,ilmversity.com,ilmversity.com/careers,https://ilmversity.com/contact,,,,seed_data,Pakistan,Online university,"Emphasize accessibility, learning outcomes, and content delivery",Not started
+Construction & Manufacturing,Nespak,nespak.com.pk,nespak.com.pk/careers,,,,,seed_data,Pakistan,Engineering consultancy,"Mention project management tools, BIM, or engineering software",Not started
+Construction & Manufacturing,DHA Bahawalpur,dhabahawalpur.com,dhabahawalpur.com/careers,https://dhabahawalpur.com/contact,,,,seed_data,Pakistan,Real estate / infra,"Mention project management tools, BIM, or engineering software",Not started
+Construction & Manufacturing,Descon,descon.com,descon.com/careers,https://descon.com/contact-us,,,hr.del@descon.com,seed_data,Pakistan,Engineering & construction,"Mention project management tools, BIM, or engineering software",Researching
+GovTech,NITB Pakistan,nitb.gov.pk,nitb.gov.pk/careers,,,,,seed_data,Pakistan,National IT Board,Use formal tone; reference e-governance and public-sector IT,Not started
+GovTech,e-ROZGAAR,erozgaar.punjab.gov.pk,erozgaar.punjab.gov.pk,,,,,seed_data,Pakistan,Govt freelancing program,"Use formal tone; reference transparency, citizen services, public impact",Not started
+GovTech,STZA,stza.gov.pk,stza.gov.pk/careers,,,,,seed_data,Pakistan,Special Tech Zones Authority,"Use formal tone; reference transparency, citizen services, public impact",Not started
+GreenTech,Oikolab,oikolab.com,oikolab.com/careers,,,,,seed_data,Global,Climate data API,Lead with sustainability values; mention energy data or IoT,Not started
+GreenTech,Reon Energy,reonenergy.com,reonenergy.com/careers,,,,,seed_data,Pakistan,Solar energy provider,Mention sustainability values; any IoT or embedded experience,Not started
+GreenTech,Loom Solar,loomsolar.com,loomsolar.com/careers,,,,,seed_data,India,Solar panels,Lead with sustainability values; mention energy data or IoT,Not started
+Cybersecurity,Systems Limited,systemsltd.com,systemsltd.com/careers,,,,,seed_data,Pakistan,Largest IT co in PK; CMMI L5,Reference CMMI/ISO standards; highlight enterprise/banking projects,Not started
+Cybersecurity,CrowdStrike,crowdstrike.com,crowdstrike.com/careers,,,,,seed_data,USA,Falcon platform,"Stress threat intelligence, cloud security, Falcon platform knowledge",Not started
+Cybersecurity,NETSOL Technologies,netsoltech.com,netsoltech.com/careers,,,,,seed_data,Pakistan,Listed on NASDAQ,Mention leasing/fleet domain; stress Java/Oracle or .NET skills,Not started
+Cybersecurity,Trillo Cyber,trillocyber.com,trillocyber.com/careers,,,,,seed_data,Pakistan,,"Highlight security fundamentals, threat modeling, or incident response",Not started
+AI & Data Science,Anthropic,anthropic.com,anthropic.com/jobs,,,,,seed_data,USA,Safety-focused AI lab,Align strongly with responsible AI values and safety research,Not started
+AI & Data Science,Arbisoft,arbisoft.com,arbisoft.com/careers,,,,,seed_data,Pakistan,Django/React/ML shop,Highlight Django + React stack; mention open-source contributions,Not started
+AI & Data Science,Folio3,folio3.com,folio3.com/careers,,,,,seed_data,Pakistan,AI & enterprise software,Emphasize AI/ML project delivery; mention cloud (AWS/Azure) experience,Not started
+AI & Data Science,10Pearls,10pearls.com,10pearls.com/careers,,,,,seed_data,Pakistan,Product engineering,Highlight product engineering mindset and cross-functional teamwork,Not started
+AI & Data Science,Convex Interactive,convexinteractive.com,convexinteractive.com/careers,,,,,seed_data,Pakistan,AI+mobile,Mention specific ML frameworks (PyTorch/TF/sklearn); show curiosity,Not started
